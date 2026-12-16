@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoseph Eshetu | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Yoseph<span>.</span></h1>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn">
+                ☀️ Light Mode
+            </button>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>Hello, I'm</h3>
+            <h1>Yoseph Eshetu</h1>
+            <h2><span id="typing"></span></h2>
+
+            <p>
+                Welcome to my personal portfolio website.
+                I am passionate about programming and technology.
+            </p>
+
+            <a href="#projects" class="btn">View My Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="Yoseph Eshetu">
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+            <p>
+                My name is <strong>Yoseph Eshetu</strong>.
+                I am from Hawassa, Ethiopia.
+
+                I study Information Systems at the
+                University of Gondar.
+
+                I am interested in programming, technology,
+                and sports. I have skills in Java and HTML.
+
+                My goal is to become a professional software
+                developer and create useful applications.
+            </p>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Programming Language</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Problem Solving</h3>
+                <p>Learning and Improving</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Library Management System</h3>
+                <p>
+                    A system designed to manage library books,
+                    students, and borrowing activities.
+                </p>
+                <span>Java | HTML</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Farmers Market System</h3>
+                <p>
+                    A system designed to connect farmers
+                    with customers and manage market activities.
+                </p>
+                <span>Java | HTML</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-info">
+
+            <div class="contact-card">
+                <h3>Email</h3>
+                <a href="mailto:yosefeshetu238@gmail.com">
+                    Send me an email
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <h3>Location</h3>
+                <p>Hawassa, Ethiopia</p>
+            </div>
+
+            <form class="contact-form"
+                  action="https://formsubmit.co/yosefeshetu238@gmail.com"
+                  method="POST">
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                >
+
+                <textarea
+                    name="message"
+                    placeholder="Write your message..."
+                    rows="6"
+                    required
+                ></textarea>
+
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New Portfolio Message"
+                >
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 Yoseph Eshetu. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" title="Back to Top">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
